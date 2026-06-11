@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FDFBF8;
+  --foreground: #2D2D2D;
+  
+  --primary: #D4B9B0; /* Dusty Rose / Muted Beige */
+  --primary-foreground: #FFFFFF;
+  
+  --secondary: #E8DED3; /* Sand / Champagne */
+  --secondary-foreground: #2D2D2D;
+  
+  --accent: #F4EBE2; /* Soft Cream */
+  --accent-foreground: #2D2D2D;
+  
+  --surface: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(212, 185, 176, 0.2);
+  --glass-shadow: 0 10px 40px -10px rgba(212, 185, 176, 0.1);
+  
+  --success: #8BA888; /* Muted Sage */
+  --warning: #D9AE8B;
+  --error: #C98B8B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  
+  --shadow-glass: var(--glass-shadow);
+  
+  --font-grifter: var(--font-playfair), serif;
+  --font-satoshi: var(--font-inter), sans-serif;
+}
+
+* {
+  border-color: var(--glass-border);
+}
+
+body {
+  background: #FDFBF8;
+  color: var(--foreground);
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.5rem;
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 185, 176, 0.1);
+}
+
+.sidebar-gradient {
+  background: #FFFFFF;
+  border-right: 1px solid var(--glass-border);
+}
+
+.luxury-glow {
+  box-shadow: 0 0 30px rgba(212, 185, 176, 0.15);
+}
+
+.category-hover {
+  transition: all 0.3s ease;
+}
+.category-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px -5px rgba(212, 185, 176, 0.2);
+}
